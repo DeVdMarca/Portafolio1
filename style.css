@@ -167,11 +167,10 @@ body {
 }
 
 .space-content {
-    max-width: 800px;
     width: 100%;
-    border-left: 3px solid #00f3ff;
-    padding-left: 20px;
-    color: #e0e0e5;
+    max-width: 1100px; /* Evita que se expanda demasiado en pantallas grandes */
+    margin: 0 auto;
+    box-sizing: border-box;
 }
 
 .space-content h2 {
@@ -480,9 +479,7 @@ body {
     color: #00f3ff;
 }
 
-/* ==========================================================================
-   ANCLAJE EXCLUSIVO: SOBRE MÍ (#nodo-sobre-mi)
-   ========================================================================== */
+/*   ANCLAJE EXCLUSIVO: SOBRE MÍ (#nodo-sobre-mi)*/
 #nodo-sobre-mi .about-layout {
     display: flex;
     gap: 25px;
@@ -599,9 +596,7 @@ body {
     color: #aaaaaa;
 }
 
-/* ==========================================================================
-   ANCLAJE EXCLUSIVO: CORE STACK (#nodo-stack)
-   ========================================================================== */
+/*    ANCLAJE EXCLUSIVO: CORE STACK (#nodo-stack)  */
 #nodo-stack .stack-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
